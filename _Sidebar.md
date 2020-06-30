@@ -2,8 +2,8 @@
 * Quick Links
   1. [Cookbook](Cookbook)
   1. [Troubleshooting](Troubleshooting)
-* A Short Users Guilde to Chisel 
-  1. [Introduction](sulp-Introduction)
+* A Short Users Guilde to Chisel
+  1. [Introduction](sulp-Instroduction)
   1. [init flow](init-flow)
   1. [git flow](git-flow)
   1. [vpp flow](vpp-flow)
