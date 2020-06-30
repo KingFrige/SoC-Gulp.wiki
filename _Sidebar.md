@@ -12,12 +12,9 @@
   1. [asic flow](asic-flow)
   1. [fpga flow](fpga-flow)
 
-
 * Appendix  
   1. [gulp](gulp)
   1. [nodejs](nodejs)
   1. [npm](npm)
 
-
  **Release Notes**
-

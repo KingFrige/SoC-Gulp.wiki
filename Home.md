@@ -1,7 +1,6 @@
-欢迎使用SoC-Gulp
-==========
+# 欢迎使用SoC-Gulp
 
-### 原则 & 目标
+## 原则 & 目标
 
 * 简单，易于部署
 * 插件化，易于扩展
@@ -11,36 +10,60 @@
 * 规范导入的设计文件
 * 发挥gulp task的优势: 分割组合task/创建替换task.....
 * 报告rpt做独立收集
-* 以IP设计为中心的flow，收集IP相关的数据：mem/port/interface/testcase
+* 以IP设计为中心的flow，收集IP相关的数据：git-config/vpp-config/mem/port/interface/testcase
 
-### Flow - 规范
+## Flow - 规范
 
 * file       - 归档
 * run/build  - 执行的flow任务
 * report     - 收集报告，生成信息
 * regression - 生成run/build与report的pattern
 
+## SoC-Gulp项目目录结构
 
-### Flow 空间概念
+> demo/
+> ├── README.md
+> ├── asic
+> ├── config
+> │   ├── json
+> │   └── proj_config
+> ├── docs
+> ├── fpga
+> │   └── demo
+> ├── rtl
+> ├── signoff
+> ├── sourceme.bash
+> ├── sourceme.csh
+> ├── toolchain
+> ├── verif
+> │   └── demo
+> └── work.ts
+
+## Flow 空间概念
 
 * project 存放多个不同的work
+
+> 例如，demo是一个项目，目录下保护多个work，verif是验证的workspace，asic是针对不同工艺做SoC级综合的workspace，fpga是FPGA流程的workspace，signoff是使用EDA工作做静态分析的workspace。
+
 * work 存在project之下，包含自己的配置文件work.ts
 
-### module style
+> 以verif这个验证的workspace为例， demo是一个work，针对不同的testbench还可以建立其他类似verif/demo的work。
+
+## module style
 
 [module-info](module-info)
 
-### testcase style
+## testcase style
 
 [testcase-structure](testcase-structure)
 
-### testbench structure
+## testbench structure
 
 [testbench-structure](testbench-structure)
 
-### Flow
+## Flow
 
-#### default -> 手脚架工具
+### default -> 手脚架工具
 
 * init
 * new:verif
@@ -49,7 +72,7 @@
 
 ![init](./chart/init/demo.jpg)
 
-#### git
+### git
 
 * git_file
 
@@ -62,14 +85,14 @@
 
 ![vpp](./chart/vpp/demo.jpg)
 
-#### mem
+### mem
 
 * mem_file
 * mem_verif
 * mem_report
 * mem_regression
 
-#### verif
+### verif
 
 * verif_file
 * verif_case
@@ -82,7 +105,7 @@
 
 ![verif](./chart/verif/demo.jpg)
 
-#### asic
+### asic
 
 * asic_file
 * asic_constrain
@@ -93,7 +116,7 @@
 
 ![asic](./chart/asic/demo.jpg)
 
-#### fpga
+### fpga
 
 * fpga_file
 * fpga_constrain
@@ -105,16 +128,16 @@
 
 ![fpga](./chart/fpga/demo.jpg)
 
-#### signoff
+### signoff
 
 * signoff_file
 * signoff_spyglass
-* signoff_pt 
+* signoff_pt
 * signoff_fm
 * signoff_report
 * signoff_regression
 
-#### ci
+### ci
 
 * ci_file
 * ci_run
