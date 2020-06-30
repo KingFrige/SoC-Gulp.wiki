@@ -1,9 +1,12 @@
 module-info
 ===========
 
+**SoC-Gulp 是以IP为中心的设计方法学构建的flow，使用SoC-Gulp前需要规范化IP（或module）。**
+
 使用`module_info.json5`标注模块在SoC中的信息，请参考[pipeLiningAdder](https://github.com/KingFrige/pipeLiningAdder)
 
 #### `module_info.json5`在模块目录中的位置
+
 ```
 ├── flist.f
 ├── hdl
@@ -22,6 +25,7 @@ module-info
 ```
 
 #### `module_info.json5`信息结构
+
 * topModule
 
 用于描述模块的顶层`module`的名字，`topModule`可用于命名等用途。
