@@ -1,5 +1,4 @@
-git-config
-==========
+# git-config
 
 ```csv
 url                                              ,path                   ,name                   ,submodule  ,branch
