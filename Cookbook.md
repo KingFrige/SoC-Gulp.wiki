@@ -32,18 +32,18 @@ SoC-Gulp
 - new:asic
 - new:fpga
 
-![init](./flow/init/chart/demo.jpg)
+![init](./chart/init/demo.jpg)
 
 #### git
 - git_file
 
-![git](./flow/git/chart/demo.jpg)
+![git](./chart/git/demo.jpg)
 
 ### vpp
 - vpp_file
 - vpp_run
 
-![vpp](./flow/vpp/chart/demo.jpg)
+![vpp](./chart/vpp/demo.jpg)
 
 #### verif
 - verif_file
@@ -55,7 +55,7 @@ SoC-Gulp
 - verif_regression
 - verif_wave
 
-![verif](./flow/verif/chart/demo.jpg)
+![verif](./chart/verif/demo.jpg)
 
 #### asic
 - asic_file
@@ -65,7 +65,7 @@ SoC-Gulp
 - asic_regression
 - asic_view --> start_gui
 
-![asic](./flow/asic/chart/demo.jpg)
+![asic](./chart/asic/demo.jpg)
 
 #### fpga
 - fpga_file
@@ -76,7 +76,7 @@ SoC-Gulp
 - fpga_regression
 - fpga_view --> start_gui
 
-![fpga](./flow/fpga/chart/demo.jpg)
+![fpga](./chart/fpga/demo.jpg)
 
 #### mem
 - mem_file
