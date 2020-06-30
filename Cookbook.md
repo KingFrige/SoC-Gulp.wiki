@@ -1,4 +1,4 @@
-欢迎来的sulp的Cookbook。
+欢迎来到sulp的Cookbook。
 
 - [如何初始化项目？](#如何初始化项目)
 - [如何初始化workspace？](#如何初始化workspace)
