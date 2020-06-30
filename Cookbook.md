@@ -1,5 +1,7 @@
 欢迎来的sulp的Cookbook。
 
+[TOC]
+
 #### 如何初始化项目？
 - init
 - new:verif
