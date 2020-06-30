@@ -4,20 +4,19 @@
   1. [Troubleshooting](Troubleshooting)
 * A Short Users Guilde to Chisel 
   1. [Introduction](sulp-Introduction)
-
-  1. [./flow/init/init-flow](init flow)
-  1. [./flow/git/git-flow](git flow)
-  1. [./flow/vpp/vpp-flow](vpp flow)
-  1. [./flow/verif/verif-flow](verif flow)
-  1. [./flow/mem/mem-flow](mem flow)
-  1. [./flow/asic/asic-flow](asic flow)
-  1. [./flow/fpga/fpga-flow](fpga flow)
+  1. [init flow](./flow/init/init-flow)
+  1. [git flow](./flow/git/git-flow.md)
+  1. [vpp flow](./flow/vpp/vpp-flow)
+  1. [verif flow](./flow/verif/verif-flow)
+  1. [mem flow](./flow/mem/mem-flow)
+  1. [asic flow](./flow/asic/asic-flow)
+  1. [fpga flow](./flow/fpga/fpga-flow)
 
 
 * Appendix  
-  1. [./appendix/gulp](gulp)
-  1. [./appendix/nodejs](nodejs)
-  1. [./appendix/npm](npm)
+  1. [gulp](./appendix/gulp)
+  1. [nodejs](./appendix/nodejs)
+  1. [npm](./appendix/npm)
 
 
  ** Release Notes**
