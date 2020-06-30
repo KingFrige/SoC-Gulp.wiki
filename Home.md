@@ -21,23 +21,25 @@
 
 ## SoC-Gulp项目目录结构
 
->demo/
->├── README.md
->├── asic
->├── config
->│   ├── json
->│   └── proj_config
->├── docs
->├── fpga
->│   └── demo
->├── rtl
->├── signoff
->├── sourceme.bash
->├── sourceme.csh
->├── toolchain
->├── verif
->│   └── demo
->└── work.ts
+<blockquote>
+demo/
+├── README.md
+├── asic
+├── config
+│   ├── json
+│   └── proj_config
+├── docs
+├── fpga
+│   └── demo
+├── rtl
+├── signoff
+├── sourceme.bash
+├── sourceme.csh
+├── toolchain
+├── verif
+│   └── demo
+└── work.ts
+</blockquote>
 
 ## Flow 空间概念
 
