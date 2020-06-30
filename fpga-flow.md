@@ -1,2 +1,3 @@
-SoC-Gulp fpga flow
-==================
+# SoC-Gulp fpga flow
+
+## 目录结构

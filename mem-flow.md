@@ -1,10 +1,10 @@
-SoC-Gulp mem flow
-=====
+# SoC-Gulp mem flow
 
+## 目录结构
 
 ## Memory system
-- memory动态调节系统
-- memory大小迅速调整
-- 不同memory版本生成供评估
 
-- SoC memory 参数化
+* memory动态调节系统
+* memory大小迅速调整
+* 不同memory版本生成供评估
+* SoC memory 参数化
