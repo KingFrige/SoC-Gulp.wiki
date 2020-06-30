@@ -5,13 +5,13 @@ module-info
 
 使用`module_info.json5`标注模块在SoC中的信息，请参考[pipeLiningAdder](https://github.com/KingFrige/pipeLiningAdder)
 
-#### `module_info.json5`在模块目录中的位置
+#### module的目录结构
 
 ```
-├── flist.f
+├── flist.f                                <-- module的文件列表
 ├── hdl
 │   └── pipeLiningAdder.v
-├── module.info.json5                      <-- Here
+├── module.info.json5                      <-- 用于描述module
 ├── README.md
 └── sim
     ├── run
@@ -24,7 +24,7 @@ module-info
         └── TestBench.v
 ```
 
-#### `module_info.json5`信息结构
+#### `module_info.json5`字段描述
 
 * topModule
 
@@ -53,6 +53,11 @@ module-info
 * flist
 
 提供模块的hdl文件列表文件名，根据`tag`标注flist。
+`asic-sim`  -- 用于asic仿真的flist
+`asic-syn`  -- 用于asic综合的flist
+`fpga-sim`  -- 用于fpga仿真的flist
+`fpga-syn`  -- 用于fpga综合的flist
+`dummy`     -- asic/fpga流程使用仅有接口（dummy）的flist
 
 * port
 
