@@ -23,10 +23,25 @@ module-info
 
 #### `module_info.json5`信息结构
 * topModule
+用于描述模块的顶层`module`的名字，`topModule`可用于命名等用途。
+
 * verdor
+用于描述模块的提供商。
+
 * gateCount_K
+用于提供模块综合后的粗略门级数量，以供提取做SoC的面积粗略评估使用。
+
 * ramSize_KB
+显示模块内部调用的ram的大小，可用于评估SoC的memory大小。
+
 * slaveSpace_KB
+提供模块的`slave`口的寻址空间。
+
 * protocol
+显示模块使用到的标准协议。例如: AXI/AHB/wishbone/TileLink...
+
 * flist
+提供模块的hdl文件列表文件名，根据`tag`标注flist。
+
 * port
+描述模块的顶层端口信息，根据协议属性与clock/rst属性描述。
