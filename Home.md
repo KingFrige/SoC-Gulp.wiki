@@ -1,4 +1,4 @@
-欢迎使用SoC-Gulp！SoC-Gulp
+欢迎使用SoC-Gulp
 ==========
 
 ### 原则 & 目标
