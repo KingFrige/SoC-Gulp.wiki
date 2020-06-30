@@ -1,3 +1,7 @@
+SoC-Gulp mem flow
+=====
+
+
 ## Memory system
 - memory动态调节系统
 - memory大小迅速调整
