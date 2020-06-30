@@ -21,7 +21,7 @@
 
 ## SoC-Gulp项目目录结构
 
-<blockquote>
+```
 demo/
 ├── README.md
 ├── asic
@@ -39,7 +39,7 @@ demo/
 ├── verif
 │   └── demo
 └── work.ts
-</blockquote>
+```
 
 ## Flow 空间概念
 
