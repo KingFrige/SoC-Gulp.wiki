@@ -22,11 +22,11 @@ module-info
 ```
 
 #### `module_info.json5`信息结构
-*topModule*
-*verdor*
-*gateCount_K*
-*ramSize_KB*
-*slaveSpace_KB*
-*protocol*
-*flist*
-*port*
+* topModule
+* verdor
+* gateCount_K
+* ramSize_KB
+* slaveSpace_KB
+* protocol
+* flist
+* port
