@@ -3,20 +3,20 @@
   1. [Cookbook](Cookbook)
   1. [Troubleshooting](Troubleshooting)
 * A Short Users Guilde to Chisel 
-  1. [Introduction](Introduction)
-  1. [gulp](gulp)
-  1. [init flow](init-flow)
-  1. [git flow](git-flow)
-  1. [vpp flow](vpp-flow)
-  1. [verif flow](verif-flow)
-  1. [mem flow](mem-flow)
-  1. [asic flow](asic-flow)
-  1. [fpga flow](fpga-flow)
+  1. [Introduction](sulp-Introduction)
+  1. [init flow](./flow/init/init-flow)
+  1. [git flow](./flow/git/git-flow)
+  1. [vpp flow](./flow/vpp/vpp-flow)
+  1. [verif flow](./flow/verif/verif-flow)
+  1. [mem flow](./flow/mem/mem-flow)
+  1. [asic flow](./flow/asic/asic-flow)
+  1. [fpga flow](./flow/fpga/fpga-flow)
 
 
 * Appendix  
-  1. [nodejs](nodejs)
-  1. [npm](npm)
+  1. [gulp](./appendix/gulp)
+  1. [nodejs](./appendix/nodejs)
+  1. [npm](./appendix/npm)
 
 
  ** Release Notes**
