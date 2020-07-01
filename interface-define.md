@@ -1,12 +1,14 @@
-gulp flow - interface command
-===============
-### help
-```
+# gulp flow - interface command
+
+## help
+
+```bash
 gulp --helpall
 ```
 
-### 命令定义
-```
+## 命令定义
+
+```bash
 <> args, must add
 [] optional
 gulp <v.>:<n.>   [parameter]
@@ -17,34 +19,39 @@ work_dir --> work.ts dir
 profile --> hook env[tool env]
 ```
 
-### project
-```
+## project
+
+```bash
 gulp create:proj -n,--name <name>
 gulp clean:proj -n,--name <name>
 gulp init:proj -n,--name <name>
 ```
 
-### verif
-#### help
-```
+## verif
+
+### verif help
+
+```bash
 gulp verif:help
 ```
 
-#### project
+### verif project
+
 - add verif project
 
-```
+```bash
 gulp add:verifprj -n <name>
 gulp rm:verifprj  -n <name>
 ```
 
-#### file
-- genarate flist 
-    * dut  flist [sim|syn|dummy]
-    * asic flist
-    * fpga flist
+### verif file
 
-```
+* genarate flist
+  - dut flist [sim|syn|dummy]
+  - asic flist
+  - fpga flist
+
+```bash
 gulp vpp:component
 gulp _genDutFl [sim|syn|dummy]
 gulp gen:dutFl
@@ -53,10 +60,12 @@ gulp gen:asicFl  [ -p,--process [--rtl | --pre | --post] ]
 gulp gen:fpgaFl  [ -s,--step [sim|syn] ]
 ```
 
-#### scCompile
+### scCompile
+
 - build sc testcase
 - build sc sim link file
-```
+
+```bash
 gulp _compileSCSuitCaseApi
 gulp _linkSCSuitCaseApi
 gulp build:scSuitcaseApi
@@ -66,11 +75,12 @@ gulp build:scSuitSimLib
 gulp clean:scsuit
 ```
 
-#### testcase
+### testcase
+
 - add testcase
 - build testcase
 
-```
+```bash
 gulp _compileSCCase
 gulp _linkSCCase
 
@@ -84,10 +94,11 @@ gulp build:sdkcase [ --case <testcase> -T,-template <template> ]
 gulp add:sdkcase --case <testcase> 
 ```
 
-#### sim[asic & fpga]
+### sim[asic & fpga]
+
 - use simulator to sim: vlog/elab/sim
 
-```
+```bash
 gulp run:elab [--case <testcase>]
 gulp run:sim  [--case <testcase>]
 
@@ -95,44 +106,50 @@ gulp runfpga:elab [ --case <testcase>]
 gulp runfpga:sim  [ --case <testcase>]
 ```
 
-#### verdi
+### verdi
+
 - vericom compile rtl
 - verdi load flist & fsdb file
 
-```
+```bash
 gulp verdi:comp
 gulp verdi:load
 
 gulp load:wave
 ```
 
-#### regression
+### regression
+
 - genarate sim list
 
-```
+```bash
 gulp setup:simRegression [-noRun]
 gulp setup:rptRegression [-noRun]
 ```
 
-#### report
-```
+### report
+
+```bash
 gulp show:caserpt [ --case <testcase> ]
 ```
 
-#### doc
-```
-gulp add:casedoc 
-gulp show:casedoc 
+### doc
+
+```bash
+gulp add:casedoc
+gulp show:casedoc
 ```
 
-#### clean
-```
+### clean
+
+```bash
 gulp clean:sim
 gulp clean:regression
 ```
 
-### backend
-```
+## backend
+
+```bash
 gulp setup:spglass
 gulp setup:lint
 gulp setup:fm
@@ -141,22 +158,26 @@ gulp setup:syn
 gulp setup:pr
 ```
 
+## fpga
 
-### fpga
-#### project
+### fpga project
+
 - add fpga project
-```
+
+```bash
 gulp add:fpgaprj -n,--name <name>
 ```
 
-#### syn & implemation
-```
+### syn & implemation
+
+```bash
 gulp setup:fpga
 gulp create:fpgaIP
 gulp build:fpga
 ```
 
-#### clean
-```
+### fpga clean
+
+```bash
 gulp clean:fpga
 ```

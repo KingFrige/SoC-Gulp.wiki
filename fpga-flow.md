@@ -2,6 +2,13 @@
 
 ## 目录结构
 
+```
+fpga
+└── demo
+    ├── config
+    └── work.ts
+```
+
 ## syn
 
-## imp
+## impverif/

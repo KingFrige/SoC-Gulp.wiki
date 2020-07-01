@@ -2,6 +2,10 @@
 
 ## 目录结构
 
+## module memory config
+
+## task及其依赖关系
+
 ## Memory system
 
 * memory动态调节系统
