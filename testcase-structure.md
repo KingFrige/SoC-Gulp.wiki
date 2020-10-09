@@ -41,6 +41,9 @@ testcase生成的时间戳
 
 标注testcase所属的组，用于匹配testbench上的monitor或者task，仿真的elab阶段会进行解析
 
+优点：相同组的testcase可以减少编译次数
+
+
 * timeoutMS
 
 仿真的超时退出时间，单位为毫秒(MS)
