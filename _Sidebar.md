@@ -11,6 +11,7 @@
   1. [mem flow](mem-flow)
   1. [asic flow](asic-flow)
   1. [fpga flow](fpga-flow)
+  1. [debug-ways](debug-sulp)
 
 * Appendix  
   1. [gulp](gulp)
