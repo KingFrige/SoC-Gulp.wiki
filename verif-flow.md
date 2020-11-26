@@ -1,5 +1,7 @@
 # SoC-Gulp verif flow
 
+![verif](./chart/verif/demo.jpg)
+
 ## 目录结构
 
 ```
