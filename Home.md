@@ -65,7 +65,7 @@ demo/
 
 ## Flow
 
-### default -> 手脚架工具
+### [default -> 手脚架工具](init-flow)
 
 * init
 * new:verif
@@ -74,27 +74,27 @@ demo/
 
 ![init](./chart/init/demo.jpg)
 
-### git
+### [git](git-flow)
 
 * git_file
 
 ![git](./chart/git/demo.jpg)
 
-### vpp
+### [vpp](vpp-flow)
 
 * vpp_file
 * vpp_run
 
 ![vpp](./chart/vpp/demo.jpg)
 
-### mem
+### [mem](mem-flow)
 
 * mem_file
 * mem_verif
 * mem_report
 * mem_regression
 
-### verif
+### [verif](verif-flow)
 
 * verif_file
 * verif_case
@@ -107,7 +107,7 @@ demo/
 
 ![verif](./chart/verif/demo.jpg)
 
-### asic
+### [asic](asic-flow)
 
 * asic_file
 * asic_constrain
@@ -118,7 +118,7 @@ demo/
 
 ![asic](./chart/asic/demo.jpg)
 
-### fpga
+### [fpga](fpag-flow)
 
 * fpga_file
 * fpga_constrain
@@ -130,7 +130,7 @@ demo/
 
 ![fpga](./chart/fpga/demo.jpg)
 
-### signoff
+### [signoff](signoff-flow)
 
 * signoff_file
 * signoff_spyglass
@@ -139,7 +139,7 @@ demo/
 * signoff_report
 * signoff_regression
 
-### ci
+### [ci](ci-flow)
 
 * ci_file
 * ci_run
